@@ -32,7 +32,7 @@ RUN target="$(cat /tmp/rust-target)" \
  && mkdir -p /out \
  && cp "target/$target/release/scribewatch" /out/scribewatch
 
-FROM alpine:3.24@sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6 AS runtime
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS runtime
 ENV SCRIBEWATCH_HOST=0.0.0.0 \
     SCRIBEWATCH_PORT=3000 \
     SCRIBEWATCH_CONFIG_DIR=/config \
