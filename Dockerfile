@@ -11,7 +11,7 @@ COPY frontend/ ./
 COPY src/api/embedded.rs /src/src/api/embedded.rs
 RUN npm run check && npm test && npm run build
 
-FROM rust:1.100.0-trixie@sha256:e84068000361bf3d4a5ba2b7647f62893528b1eb9f847d7a23b493f5ce8ea254 AS builder
+FROM rust:1.100.1-trixie@sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2 AS builder
 ARG TARGETARCH
 WORKDIR /src
 COPY rust-toolchain.toml ./
